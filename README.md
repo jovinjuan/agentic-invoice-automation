@@ -1,4 +1,4 @@
-# Agentic Invoice Processing & Financial Recap Automation
+# Agentic Invoice Processing Automation
 
 ![Orchestrator](https://img.shields.io/badge/Orchestrator-n8n-FF6D5A?style=flat-square&logo=n8n&logoColor=white)
 ![AI Models](https://img.shields.io/badge/AI%20Models-Gemini%20%7C%20GPT-4285F4?style=flat-square)
@@ -8,8 +8,7 @@
 ![Docker](https://img.shields.io/badge/Deployment-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 ## 1. Overview
-An end-to-end agentic workflow system built to automate physical invoice processing and financial recapitulation. The system utilizes a **Telegram** user interface with **Odoo ERP** using **n8n** as the workflow orchestrator. 
-The AI Agent (powered by **Gemini** and **GPT** with **PostgreSQL** session memory) handles document extraction and reasoning, while a **Human-in-the-Loop (HITL)** mechanism step ensures financial records integrity.
+An end-to-end agentic workflow system built to automate physical invoice processing and financial recapitulation. The system utilizes a **Telegram** user interface with **Odoo ERP** using **n8n** as the workflow orchestrator, powered by **Gemini** and **GPT** with **PostgreSQL** session memory handles document extraction and reasoning, while a **Human-in-the-Loop (HITL)** mechanism step ensures financial records integrity.
 
 ## 2. Pain Point
 Manual invoice recording and financial bookkeeping present several operational bottlenecks:
@@ -24,12 +23,12 @@ Automates data extraction from invoice photos via Telegram and syncs directly wi
 
 | Component | Technology | Role in System |
 | :--- | :--- | :--- |
-| **Workflow Engine** | n8n (Self-Hosted) | Event-driven orchestration, webhook routing, and API integration |
+| **Workflow Engine** | n8n | Event-driven orchestration, webhook routing, and API integration |
 | **AI Agent Models** | Google Gemini & OpenAI GPT | Multimodal invoice extraction, entity structuring, and reasoning |
 | **Session Memory** | PostgreSQL | Persistent conversational state and staging transaction context |
-| **User Interface** | Telegram Bot API | Document upload channel and interactive HITL approval interface |
-| **ERP** | Odoo ERP | Automated recording of sales/purchase invoices and financial recaps |
-| **Containerization** | Docker & Docker Compose | Local deployment environment |
+| **User Interface** | Telegram Bot | Document upload channel and interactive HITL approval interface |
+| **ERP** | Odoo  | Automated recording of sales/purchase invoices and financial recaps |
+| **Containerization** | Docker Compose | Local deployment environment |
 
 ## 4. Template n8n
 
@@ -51,7 +50,7 @@ Automates data extraction from invoice photos via Telegram and syncs directly wi
 ### Step-by-Step Setup
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/jovinjuan/agentic-invoice-automation.git]
+   git clone https://github.com/jovinjuan/agentic-invoice-automation.git
    cd agentic-invoice-automation
    ```
 
